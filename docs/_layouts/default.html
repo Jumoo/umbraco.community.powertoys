@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-GB" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1c4899">
+{% seo %}
+    <link rel="preload" href="{{ '/assets/fonts/barlow-400-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="icon" href="{{ '/assets/images/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap site-header__bar">
+        <a class="site-header__brand" href="{{ '/' | relative_url }}">
+          <span class="site-header__name">{{ site.title }}</span>
+        </a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="{{ '/' | relative_url }}">Power toys</a>
+          <a href="{{ '/install.html' | relative_url }}">Install</a>
+          <a href="https://www.nuget.org/packages/Umbraco.Community.PowerToys/">NuGet</a>
+          <a href="https://github.com/Jumoo/umbraco.community.powertoys">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" class="wrap main-content">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <a class="site-footer__wordmark" href="https://jumoo.co.uk/" aria-label="Jumoo">
+          {% include jumoo-wordmark.svg %}
+        </a>
+        <p>
+          {{ site.title }} is a free community project from
+          <a href="https://jumoo.co.uk/">Jumoo</a>, the makers of uSync and Translation Manager.
+          Issues and pull requests are welcome on
+          <a href="https://github.com/Jumoo/umbraco.community.powertoys">GitHub</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
