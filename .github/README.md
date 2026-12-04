@@ -1,7 +1,8 @@
 # Power Toys for Umbraco
 
-[![Downloads](https://img.shields.io/nuget/dt/Umbraco.Community.PowerToys?color=cc9900)](https://www.nuget.org/packages/Umbraco.Community.PowerToys/)
-[![NuGet](https://img.shields.io/nuget/vpre/Umbraco.Community.PowerToys?color=0273B3)](https://www.nuget.org/packages/Umbraco.Community.PowerToys)
+[![Umbraco.Community.PowerToys versions](https://releases.jumoo.co.uk/badges/versions/Umbraco.Community.PowerToys.svg)](https://releases.jumoo.co.uk/package.html?name=Umbraco.Community.PowerToys)
+[![Umbraco.Community.PowerToys downloads](https://releases.jumoo.co.uk/badges/downloads/Umbraco.Community.PowerToys.svg)](https://www.nuget.org/packages/Umbraco.Community.PowerToys)
+
 [![GitHub license](https://img.shields.io/github/license/jumoo/umbraco.community.powertoys?color=8AB803)](../LICENSE)
 
 A dashboard in the Umbraco Settings section for small, focused admin tools ("power toys"). Each
