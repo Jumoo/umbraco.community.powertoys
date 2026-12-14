@@ -58,13 +58,13 @@ export const manifests: Array<UmbExtensionManifest> = [
   },
   {
     type: "localization",
-    alias: "PowerToys.Tasks.Localization.EnUs",
-    name: "Tasks English (US) Localization",
+    alias: "PowerToys.Tasks.Localization.En",
+    name: "Tasks English Localization",
     weight: 0,
     meta: {
-      culture: "en-us",
+      culture: "en",
     },
-    js: () => import("./localization/en-us.js"),
+    js: () => import("./localization/en.js"),
   },
   // In the user group editor whether or not the power toy is on, so groups can be set up first
   permission(TASKS_PERMISSION_MANAGE_GLOBAL, "ManageGlobal", 300),
