@@ -58,12 +58,12 @@ export const manifests: Array<UmbExtensionManifest> = [
   },
   {
     type: "localization",
-    alias: "PowerToys.Shortcuts.Localization.EnUs",
-    name: "Keyboard Shortcuts English (US) Localization",
+    alias: "PowerToys.Shortcuts.Localization.En",
+    name: "Keyboard Shortcuts English Localization",
     weight: 0,
     meta: {
-      culture: "en-us",
+      culture: "en",
     },
-    js: () => import("./localization/en-us.js"),
+    js: () => import("./localization/en.js"),
   },
 ];

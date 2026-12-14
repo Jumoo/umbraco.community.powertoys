@@ -55,13 +55,13 @@ export const manifests: Array<UmbExtensionManifest> = [
   },
   {
     type: "localization",
-    alias: "PowerToys.Chat.Localization.EnUs",
-    name: "Chat English (US) Localization",
+    alias: "PowerToys.Chat.Localization.En",
+    name: "Chat English Localization",
     weight: 0,
     meta: {
-      culture: "en-us",
+      culture: "en",
     },
-    js: () => import("./localization/en-us.js"),
+    js: () => import("./localization/en.js"),
   },
   ...permissions,
 ];
