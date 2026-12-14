@@ -48,6 +48,11 @@ updates:
     directory: /
     schedule:
       interval: "monthly"
+    ignore:
+      # gittools/actions majors are coupled to GitVersion majors: v5 is GitVersion 7, and
+      # package-build.yml pins versionSpec 6.x. Move both together, deliberately.
+      - dependency-name: "gittools/actions"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types:
